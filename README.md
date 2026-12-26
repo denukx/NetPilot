@@ -1,2 +1,3 @@
 # NetPilot
-Windows network toolkit — diagnostics, optimization, Wi-Fi analysis, DNS management, VPN and real-time monitoring.
+windows networking network-monitor wifi dns vpn
+network-tools diagnostics speedtest nodejs
